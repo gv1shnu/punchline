@@ -2,7 +2,9 @@
 
 Punchline adds timed reaction stickers to videos in your browser. It analyzes frames locally and lets you preview or export the result.
 
-![Punchline upload screen](docs/home.png)
+![A llama runs into an electric fence while Punchline adds BOING, LOUD and bruh stickers in time](docs/demo.gif)
+
+*The demo uses the built-in emoji stickers. With a GIPHY key, as on the live site, you get animated GIPHY stickers instead.*
 
 **Try it:** [vishnugandarapu.in/punchline](https://www.vishnugandarapu.in/punchline/)
 
@@ -29,3 +31,5 @@ Videos are limited to three minutes and 500 MB. Export runs in real time and the
 ## Licence
 
 Original project code is MIT licensed. See [LICENSE](LICENSE). Dependencies retain their own licences. MediaPipe is Apache 2.0. The remotely hosted models and GIPHY stickers remain subject to their respective terms and are outside the project licence. See [GIPHY developer terms](https://developers.giphy.com/terms/).
+
+The demo GIF (`docs/demo.gif`) is a shortened, resized excerpt of [Caminandes: Gran Dillama](https://studio.blender.org/films/caminandes-2/) with stickers added. The film is (CC) caminandes.com, Blender Foundation, and the GIF is shared under the same licence, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
