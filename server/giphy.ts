@@ -32,10 +32,13 @@ interface GiphyItem {
   images?: { fixed_height?: GiphyImage };
 }
 
+/** The site is also served from GitHub Pages, which calls this function across origins. */
+const SITE_ORIGIN = 'https://www.vishnugandarapu.in';
+
 const json = (status: number, body: unknown, cache = 'no-store') =>
   new Response(JSON.stringify(body), {
     status,
-    headers: { 'content-type': 'application/json', 'cache-control': cache },
+    headers: { 'content-type': 'application/json', 'cache-control': cache, 'access-control-allow-origin': SITE_ORIGIN },
   });
 
 export async function handleStickerSearch(

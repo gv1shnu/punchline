@@ -14,6 +14,9 @@ export interface Sticker {
   thumb?: string;
 }
 
+/** Empty when the sticker function is served from the same host as the page. */
+const API_BASE = import.meta.env.VITE_API_BASE_URL ?? '';
+
 export type GiphyStatus = 'unknown' | 'ok' | 'unavailable';
 
 export interface StickerLoaderOptions {
@@ -83,7 +86,7 @@ export class StickerLoader {
     const key = `${q}|${this.opts.rating}`;
     let p = this.searches.get(key);
     if (!p) {
-      p = this.fetchImpl(`/api/stickers?${new URLSearchParams({ q, rating: this.opts.rating })}`).then(async (res) => {
+      p = this.fetchImpl(`${API_BASE}/api/stickers?${new URLSearchParams({ q, rating: this.opts.rating })}`).then(async (res) => {
         if (res.status === 503) this.status = 'unavailable';
         if (!res.ok) throw new Error(`sticker search ${res.status}`);
         this.status = 'ok';

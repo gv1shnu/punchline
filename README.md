@@ -4,7 +4,7 @@ Punchline adds timed reaction stickers to videos in your browser. It analyzes fr
 
 ![Punchline upload screen](docs/home.png)
 
-**Try it:** [meme-ar.vercel.app](https://meme-ar.vercel.app/)
+**Try it:** [vishnugandarapu.in/punchline](https://www.vishnugandarapu.in/punchline/)
 
 ## Run locally
 
