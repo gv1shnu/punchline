@@ -1,5 +1,12 @@
 # Punchline Memes
 
+![TypeScript](https://img.shields.io/badge/typescript-7-3178C6)
+![React](https://img.shields.io/badge/react-19-61DAFB)
+![Vite](https://img.shields.io/badge/vite-8-646CFF)
+![Vision](https://img.shields.io/badge/vision-MediaPipe-0097A7)
+![Stickers](https://img.shields.io/badge/stickers-GIPHY-8A2BE2)
+![Node.js](https://img.shields.io/badge/node.js-20%2B-5FA04E)
+
 Punchline adds timed reaction stickers to videos in your browser. It analyzes frames locally and lets you preview or export the result.
 
 ![A llama runs into an electric fence while Punchline adds BOING, LOUD and bruh stickers in time](docs/demo.gif)
